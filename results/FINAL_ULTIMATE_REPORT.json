@@ -1,0 +1,574 @@
+{
+  "status": "COMPLETE",
+  "observed_date": "2026-07-14",
+  "exact_reproduction": "PASS",
+  "observed_template_score": 9,
+  "exact_date_scan": {
+    "dates_scanned": 73414,
+    "score_histogram": [
+      0,
+      72915,
+      403,
+      38,
+      56,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "max_score": 9,
+    "max_score_dates": [
+      "2026-07-14"
+    ],
+    "score_9_count": 1,
+    "score_9_dates": [
+      "2026-07-14"
+    ],
+    "conditional_prevalence_score_9": 1.362138011823358e-05
+  },
+  "observed_construction_threshold": {
+    "threshold": {
+      "distinct_targets": 5,
+      "total_family_routes": 33,
+      "total_canonical_hits": 36,
+      "identity_equivalence": 1
+    },
+    "target_names": [
+      "APARTMENT",
+      "LOCATION_PHRASE",
+      "AGE",
+      "FIRST_NAME",
+      "FULL_NAME"
+    ],
+    "hit_counts_by_target": [
+      14,
+      11,
+      6,
+      4,
+      1
+    ],
+    "route_counts_by_target": [
+      13,
+      9,
+      6,
+      4,
+      1
+    ]
+  },
+  "null_aggregate": {
+    "REAL_OBSERVER_RANDOM_DATE": {
+      "replicates": 3,
+      "total_trials": 3000000,
+      "hits_template_score_9": 33,
+      "p_plus_one_hits_template_score_9": 1.1333329555556814e-05,
+      "hits_construction_at_least_observed": 18162,
+      "p_plus_one_hits_construction_at_least_observed": 0.006054331315222895,
+      "hits_identity_equivalence": 3000000,
+      "p_plus_one_hits_identity_equivalence": 1.0,
+      "hits_joint_all_thresholds": 33,
+      "p_plus_one_hits_joint_all_thresholds": 1.1333329555556814e-05
+    },
+    "RANDOM_OBSERVER_UNIFORM_HEBREW_FIXED_DATE": {
+      "replicates": 3,
+      "total_trials": 3000000,
+      "hits_template_score_9": 0,
+      "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+      "hits_construction_at_least_observed": 72393,
+      "p_plus_one_hits_construction_at_least_observed": 0.024131325289558237,
+      "hits_identity_equivalence": 3389,
+      "p_plus_one_hits_identity_equivalence": 0.0011299996233334589,
+      "hits_joint_all_thresholds": 0,
+      "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+    },
+    "RANDOM_OBSERVER_NUMERIC_MATCHED_FIXED_DATE": {
+      "replicates": 3,
+      "total_trials": 3000000,
+      "hits_template_score_9": 0,
+      "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+      "hits_construction_at_least_observed": 53879,
+      "p_plus_one_hits_construction_at_least_observed": 0.01795999401333533,
+      "hits_identity_equivalence": 4049,
+      "p_plus_one_hits_identity_equivalence": 0.00134999955000015,
+      "hits_joint_all_thresholds": 0,
+      "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+    },
+    "JOINT_RANDOM_DATE_OBSERVER_UNIFORM_HEBREW": {
+      "replicates": 3,
+      "total_trials": 3000000,
+      "hits_template_score_9": 0,
+      "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+      "hits_construction_at_least_observed": 7620,
+      "p_plus_one_hits_construction_at_least_observed": 0.002540332486555838,
+      "hits_identity_equivalence": 3460,
+      "p_plus_one_hits_identity_equivalence": 0.0011536662821112393,
+      "hits_joint_all_thresholds": 0,
+      "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+    },
+    "JOINT_RANDOM_DATE_OBSERVER_NUMERIC_MATCHED": {
+      "replicates": 3,
+      "total_trials": 3000000,
+      "hits_template_score_9": 0,
+      "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+      "hits_construction_at_least_observed": 7014,
+      "p_plus_one_hits_construction_at_least_observed": 0.0023383325538891488,
+      "hits_identity_equivalence": 4011,
+      "p_plus_one_hits_identity_equivalence": 0.0013373328875557042,
+      "hits_joint_all_thresholds": 0,
+      "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+    }
+  },
+  "perturbation_summary": {
+    "radius": 500,
+    "perturbations_tested": 3286,
+    "template_score_9_count": 0,
+    "construction_ge_observed_count": 1708,
+    "max_template_score": 8,
+    "top_20": [
+      {
+        "component": "birth_year",
+        "delta": 249,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 47,
+        "total_canonical_hits": 55,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 367,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 45,
+        "total_canonical_hits": 54,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -476,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 44,
+        "total_canonical_hits": 50,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -305,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 44,
+        "total_canonical_hits": 49,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 425,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 49,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 264,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 48,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -450,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 47,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -115,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 160,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 233,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 43,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 454,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 51,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "age",
+        "delta": 45,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 49,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 90,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 49,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 307,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 49,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -360,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 47,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -387,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -173,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": 201,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 46,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -98,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 45,
+        "construction_ge_observed": 1
+      },
+      {
+        "component": "birth_year",
+        "delta": -40,
+        "template_score": 8,
+        "distinct_targets": 5,
+        "total_family_routes": 42,
+        "total_canonical_hits": 45,
+        "construction_ge_observed": 1
+      }
+    ]
+  },
+  "ablation": [
+    {
+      "removed_family": "QUESTION",
+      "templates_remaining": 21568,
+      "distinct_targets": 4,
+      "total_family_routes": 17,
+      "total_canonical_hits": 17,
+      "hit_counts_by_target": [
+        8,
+        3,
+        3,
+        3,
+        0
+      ],
+      "route_counts_by_target": [
+        8,
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "removed_family": "HEBREW_DATE",
+      "templates_remaining": 15808,
+      "distinct_targets": 4,
+      "total_family_routes": 11,
+      "total_canonical_hits": 12,
+      "hit_counts_by_target": [
+        5,
+        2,
+        4,
+        0,
+        1
+      ],
+      "route_counts_by_target": [
+        4,
+        2,
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "removed_family": "GREGORIAN_DATE",
+      "templates_remaining": 21568,
+      "distinct_targets": 5,
+      "total_family_routes": 14,
+      "total_canonical_hits": 16,
+      "hit_counts_by_target": [
+        5,
+        6,
+        2,
+        2,
+        1
+      ],
+      "route_counts_by_target": [
+        5,
+        4,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "removed_family": "QUESTION_HEBREW_GAP",
+      "templates_remaining": 15808,
+      "distinct_targets": 3,
+      "total_family_routes": 13,
+      "total_canonical_hits": 14,
+      "hit_counts_by_target": [
+        8,
+        3,
+        3,
+        0,
+        0
+      ],
+      "route_counts_by_target": [
+        8,
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "removed_family": "IDENTITY_REPRESENTATION",
+      "templates_remaining": 15808,
+      "distinct_targets": 4,
+      "total_family_routes": 22,
+      "total_canonical_hits": 23,
+      "hit_counts_by_target": [
+        10,
+        8,
+        3,
+        2,
+        0
+      ],
+      "route_counts_by_target": [
+        10,
+        7,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "removed_family": "BIOGRAPHICAL_CONSTANT",
+      "templates_remaining": 21568,
+      "distinct_targets": 5,
+      "total_family_routes": 22,
+      "total_canonical_hits": 25,
+      "hit_counts_by_target": [
+        9,
+        11,
+        2,
+        2,
+        1
+      ],
+      "route_counts_by_target": [
+        8,
+        9,
+        2,
+        2,
+        1
+      ]
+    }
+  ],
+  "phrase_variant_summary": {
+    "variants_tested": 24,
+    "primary_locked_score": 9,
+    "score_9_count": 1,
+    "top_variants": [
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתים עשרה",
+        "full_name_number_words_value": 2378,
+        "template_score": 9,
+        "bitmask": "111111111",
+        "is_primary_locked_combination": 1
+      },
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתיים עשרה",
+        "full_name_number_words_value": 2388,
+        "template_score": 7,
+        "bitmask": "101111101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "דירה מספר חמישים ושמונה",
+        "location_value": 1414,
+        "full_name_number_words_text": "שש מאות ושתים עשרה",
+        "full_name_number_words_value": 2378,
+        "template_score": 7,
+        "bitmask": "011101111",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "מספר הדירה חמישים ושמונה",
+        "location_value": 1419,
+        "full_name_number_words_text": "שש מאות ושתים עשרה",
+        "full_name_number_words_value": 2378,
+        "template_score": 7,
+        "bitmask": "011101111",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "דירה מספר חמישים ושמונה",
+        "location_value": 1414,
+        "full_name_number_words_text": "שש מאות ושתיים עשרה",
+        "full_name_number_words_value": 2388,
+        "template_score": 5,
+        "bitmask": "001101101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי של היום",
+        "question_value": 1359,
+        "location_text": "מספר הדירה חמישים ושמונה",
+        "location_value": 1419,
+        "full_name_number_words_text": "שש מאות ושתיים עשרה",
+        "full_name_number_words_value": 2388,
+        "template_score": 5,
+        "bitmask": "001101101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מהו התאריך העברי של היום",
+        "question_value": 1365,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתים עשרה",
+        "full_name_number_words_value": 2378,
+        "template_score": 3,
+        "bitmask": "100000101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מהו התאריך העברי של היום",
+        "question_value": 1365,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתיים עשרה",
+        "full_name_number_words_value": 2388,
+        "template_score": 3,
+        "bitmask": "100000101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי היום",
+        "question_value": 1029,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתים עשרה",
+        "full_name_number_words_value": 2378,
+        "template_score": 3,
+        "bitmask": "100000101",
+        "is_primary_locked_combination": 0
+      },
+      {
+        "question_text": "מה התאריך העברי היום",
+        "question_value": 1029,
+        "location_text": "דירה חמישים ושמונה",
+        "location_value": 1034,
+        "full_name_number_words_text": "שש מאות ושתיים עשרה",
+        "full_name_number_words_value": 2388,
+        "template_score": 3,
+        "bitmask": "100000101",
+        "is_primary_locked_combination": 0
+      }
+    ]
+  },
+  "protocol_sha256": "c512b11ee5fa398e60cb788546e62a9ff901157ad9a5e3acc01444333deb3408",
+  "script_sha256": "b28019925a05f372ad105b3b2a020bfbbbfefb5fce02692eaca8775f199c69bd",
+  "environment": {
+    "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+    "platform": "Linux-6.6.0-hiveos-x86_64-with-glibc2.39",
+    "numpy": "2.5.1",
+    "pyluach": "2.3.0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GeForce RTX 5090"
+  },
+  "runtime_seconds": 277.4532217979431,
+  "interpretation_limits": [
+    "The suite corrects algebraic rearrangements in the construction search by canonical coefficient vectors.",
+    "The suite gives the null model broad arithmetic freedom over the declared primitive values.",
+    "It does not reconstruct unlogged historical formulas or phrasings that may have been tried before discovery.",
+    "Therefore no single output should be described as a universal probability of the finding.",
+    "The joint Monte Carlo rates are empirical exceedance rates under the explicitly declared null models."
+  ]
+}

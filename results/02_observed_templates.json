@@ -1,0 +1,42 @@
+{
+  "score": 9,
+  "bitmask": "111111111",
+  "templates": [
+    {
+      "name": "T1_DATE_WORDS_TO_LOCATION",
+      "pass": true
+    },
+    {
+      "name": "T2_QUESTION_WORDS_TO_FULL_NAME_WORDS",
+      "pass": true
+    },
+    {
+      "name": "T3_QWORDS_MINUS_DDIGITS_MINUS_DWORDS_TO_APARTMENT",
+      "pass": true
+    },
+    {
+      "name": "T4_GREGORIAN_MINUS_QUESTION_HEBREW_GAP_TO_APARTMENT",
+      "pass": true
+    },
+    {
+      "name": "T5_GAP_TWO_RENDERINGS_TO_LOCATION",
+      "pass": true
+    },
+    {
+      "name": "T6_NAME_DIGITS_FEM_Q_CORE_TO_DOUBLE_DATE_CODE",
+      "pass": true
+    },
+    {
+      "name": "T7_NAME_DIGITS_MASC_HEBREW_GREGORIAN_TO_AGE",
+      "pass": true
+    },
+    {
+      "name": "T8_THREE_IDENTITY_RESIDUALS_TO_FIRST_NAME",
+      "pass": true
+    },
+    {
+      "name": "T9_FULL_DATE_BIRTH_DATECODE_CORE_TO_APARTMENT",
+      "pass": true
+    }
+  ]
+}

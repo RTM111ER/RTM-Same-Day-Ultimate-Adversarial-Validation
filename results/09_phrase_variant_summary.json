@@ -1,0 +1,117 @@
+{
+  "variants_tested": 24,
+  "primary_locked_score": 9,
+  "score_9_count": 1,
+  "top_variants": [
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתים עשרה",
+      "full_name_number_words_value": 2378,
+      "template_score": 9,
+      "bitmask": "111111111",
+      "is_primary_locked_combination": 1
+    },
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתיים עשרה",
+      "full_name_number_words_value": 2388,
+      "template_score": 7,
+      "bitmask": "101111101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "דירה מספר חמישים ושמונה",
+      "location_value": 1414,
+      "full_name_number_words_text": "שש מאות ושתים עשרה",
+      "full_name_number_words_value": 2378,
+      "template_score": 7,
+      "bitmask": "011101111",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "מספר הדירה חמישים ושמונה",
+      "location_value": 1419,
+      "full_name_number_words_text": "שש מאות ושתים עשרה",
+      "full_name_number_words_value": 2378,
+      "template_score": 7,
+      "bitmask": "011101111",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "דירה מספר חמישים ושמונה",
+      "location_value": 1414,
+      "full_name_number_words_text": "שש מאות ושתיים עשרה",
+      "full_name_number_words_value": 2388,
+      "template_score": 5,
+      "bitmask": "001101101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי של היום",
+      "question_value": 1359,
+      "location_text": "מספר הדירה חמישים ושמונה",
+      "location_value": 1419,
+      "full_name_number_words_text": "שש מאות ושתיים עשרה",
+      "full_name_number_words_value": 2388,
+      "template_score": 5,
+      "bitmask": "001101101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מהו התאריך העברי של היום",
+      "question_value": 1365,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתים עשרה",
+      "full_name_number_words_value": 2378,
+      "template_score": 3,
+      "bitmask": "100000101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מהו התאריך העברי של היום",
+      "question_value": 1365,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתיים עשרה",
+      "full_name_number_words_value": 2388,
+      "template_score": 3,
+      "bitmask": "100000101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי היום",
+      "question_value": 1029,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתים עשרה",
+      "full_name_number_words_value": 2378,
+      "template_score": 3,
+      "bitmask": "100000101",
+      "is_primary_locked_combination": 0
+    },
+    {
+      "question_text": "מה התאריך העברי היום",
+      "question_value": 1029,
+      "location_text": "דירה חמישים ושמונה",
+      "location_value": 1034,
+      "full_name_number_words_text": "שש מאות ושתיים עשרה",
+      "full_name_number_words_value": 2388,
+      "template_score": 3,
+      "bitmask": "100000101",
+      "is_primary_locked_combination": 0
+    }
+  ]
+}

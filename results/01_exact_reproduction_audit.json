@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "checks": {
+    "question_value": [
+      1359,
+      1359
+    ],
+    "question_words_text": [
+      "אלף שלוש מאות חמישים ותשע",
+      "אלף שלוש מאות חמישים ותשע"
+    ],
+    "question_words_value": [
+      2378,
+      2378
+    ],
+    "hebrew_date_text": [
+      "כט בתמוז תשפו",
+      "כט בתמוז תשפו"
+    ],
+    "hebrew_date_value": [
+      1270,
+      1270
+    ],
+    "hebrew_date_words_text": [
+      "אלף מאתיים שבעים",
+      "אלף מאתיים שבעים"
+    ],
+    "hebrew_date_words_value": [
+      1034,
+      1034
+    ],
+    "hebrew_date_digits_text": [
+      "אחד שתיים שבע אפס",
+      "אחד שתיים שבע אפס"
+    ],
+    "hebrew_date_digits_value": [
+      1286,
+      1286
+    ],
+    "gap": [
+      89,
+      89
+    ],
+    "gap_words_text": [
+      "שמונים ותשע",
+      "שמונים ותשע"
+    ],
+    "gap_words_value": [
+      1222,
+      1222
+    ],
+    "gap_digits_text": [
+      "שמונה תשע",
+      "שמונה תשע"
+    ],
+    "gap_digits_value": [
+      1171,
+      1171
+    ],
+    "date_code": [
+      147,
+      147
+    ],
+    "full_date_text": [
+      "ארבע עשרה ביולי אלפיים עשרים ושש",
+      "ארבע עשרה ביולי אלפיים עשרים ושש"
+    ],
+    "full_date_value": [
+      2303,
+      2303
+    ],
+    "full_name": [
+      612,
+      612
+    ],
+    "first_name": [
+      320,
+      320
+    ],
+    "surname": [
+      292,
+      292
+    ],
+    "location_phrase": [
+      1034,
+      1034
+    ],
+    "name_words": [
+      2378,
+      2378
+    ],
+    "name_digits_fem": [
+      1769,
+      1769
+    ],
+    "name_digits_masc": [
+      1373,
+      1373
+    ]
+  }
+}

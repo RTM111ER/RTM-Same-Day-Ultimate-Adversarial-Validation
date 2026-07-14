@@ -1,0 +1,24 @@
+{
+  "dates_scanned": 73414,
+  "score_histogram": [
+    0,
+    72915,
+    403,
+    38,
+    56,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "max_score": 9,
+  "max_score_dates": [
+    "2026-07-14"
+  ],
+  "score_9_count": 1,
+  "score_9_dates": [
+    "2026-07-14"
+  ],
+  "conditional_prevalence_score_9": 1.362138011823358e-05
+}

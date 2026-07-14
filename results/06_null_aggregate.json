@@ -1,0 +1,62 @@
+{
+  "REAL_OBSERVER_RANDOM_DATE": {
+    "replicates": 3,
+    "total_trials": 3000000,
+    "hits_template_score_9": 33,
+    "p_plus_one_hits_template_score_9": 1.1333329555556814e-05,
+    "hits_construction_at_least_observed": 18162,
+    "p_plus_one_hits_construction_at_least_observed": 0.006054331315222895,
+    "hits_identity_equivalence": 3000000,
+    "p_plus_one_hits_identity_equivalence": 1.0,
+    "hits_joint_all_thresholds": 33,
+    "p_plus_one_hits_joint_all_thresholds": 1.1333329555556814e-05
+  },
+  "RANDOM_OBSERVER_UNIFORM_HEBREW_FIXED_DATE": {
+    "replicates": 3,
+    "total_trials": 3000000,
+    "hits_template_score_9": 0,
+    "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+    "hits_construction_at_least_observed": 72393,
+    "p_plus_one_hits_construction_at_least_observed": 0.024131325289558237,
+    "hits_identity_equivalence": 3389,
+    "p_plus_one_hits_identity_equivalence": 0.0011299996233334589,
+    "hits_joint_all_thresholds": 0,
+    "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+  },
+  "RANDOM_OBSERVER_NUMERIC_MATCHED_FIXED_DATE": {
+    "replicates": 3,
+    "total_trials": 3000000,
+    "hits_template_score_9": 0,
+    "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+    "hits_construction_at_least_observed": 53879,
+    "p_plus_one_hits_construction_at_least_observed": 0.01795999401333533,
+    "hits_identity_equivalence": 4049,
+    "p_plus_one_hits_identity_equivalence": 0.00134999955000015,
+    "hits_joint_all_thresholds": 0,
+    "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+  },
+  "JOINT_RANDOM_DATE_OBSERVER_UNIFORM_HEBREW": {
+    "replicates": 3,
+    "total_trials": 3000000,
+    "hits_template_score_9": 0,
+    "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+    "hits_construction_at_least_observed": 7620,
+    "p_plus_one_hits_construction_at_least_observed": 0.002540332486555838,
+    "hits_identity_equivalence": 3460,
+    "p_plus_one_hits_identity_equivalence": 0.0011536662821112393,
+    "hits_joint_all_thresholds": 0,
+    "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+  },
+  "JOINT_RANDOM_DATE_OBSERVER_NUMERIC_MATCHED": {
+    "replicates": 3,
+    "total_trials": 3000000,
+    "hits_template_score_9": 0,
+    "p_plus_one_hits_template_score_9": 3.3333322222225924e-07,
+    "hits_construction_at_least_observed": 7014,
+    "p_plus_one_hits_construction_at_least_observed": 0.0023383325538891488,
+    "hits_identity_equivalence": 4011,
+    "p_plus_one_hits_identity_equivalence": 0.0013373328875557042,
+    "hits_joint_all_thresholds": 0,
+    "p_plus_one_hits_joint_all_thresholds": 3.3333322222225924e-07
+  }
+}

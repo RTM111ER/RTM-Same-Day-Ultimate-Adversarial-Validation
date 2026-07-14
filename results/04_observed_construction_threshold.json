@@ -1,0 +1,29 @@
+{
+  "threshold": {
+    "distinct_targets": 5,
+    "total_family_routes": 33,
+    "total_canonical_hits": 36,
+    "identity_equivalence": 1
+  },
+  "target_names": [
+    "APARTMENT",
+    "LOCATION_PHRASE",
+    "AGE",
+    "FIRST_NAME",
+    "FULL_NAME"
+  ],
+  "hit_counts_by_target": [
+    14,
+    11,
+    6,
+    4,
+    1
+  ],
+  "route_counts_by_target": [
+    13,
+    9,
+    6,
+    4,
+    1
+  ]
+}

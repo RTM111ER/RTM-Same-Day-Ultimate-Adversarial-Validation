@@ -1,0 +1,5 @@
+numpy==2.5.1
+pyluach==2.3.0
+# PyTorch is optional for CPU execution.
+# The reported GPU run used torch==2.11.0+cu128.
+# Install the PyTorch build appropriate for your system/CUDA environment.

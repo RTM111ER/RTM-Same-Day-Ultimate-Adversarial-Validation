@@ -1,0 +1,128 @@
+[
+  {
+    "removed_family": "QUESTION",
+    "templates_remaining": 21568,
+    "distinct_targets": 4,
+    "total_family_routes": 17,
+    "total_canonical_hits": 17,
+    "hit_counts_by_target": [
+      8,
+      3,
+      3,
+      3,
+      0
+    ],
+    "route_counts_by_target": [
+      8,
+      3,
+      3,
+      3,
+      0
+    ]
+  },
+  {
+    "removed_family": "HEBREW_DATE",
+    "templates_remaining": 15808,
+    "distinct_targets": 4,
+    "total_family_routes": 11,
+    "total_canonical_hits": 12,
+    "hit_counts_by_target": [
+      5,
+      2,
+      4,
+      0,
+      1
+    ],
+    "route_counts_by_target": [
+      4,
+      2,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "removed_family": "GREGORIAN_DATE",
+    "templates_remaining": 21568,
+    "distinct_targets": 5,
+    "total_family_routes": 14,
+    "total_canonical_hits": 16,
+    "hit_counts_by_target": [
+      5,
+      6,
+      2,
+      2,
+      1
+    ],
+    "route_counts_by_target": [
+      5,
+      4,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "removed_family": "QUESTION_HEBREW_GAP",
+    "templates_remaining": 15808,
+    "distinct_targets": 3,
+    "total_family_routes": 13,
+    "total_canonical_hits": 14,
+    "hit_counts_by_target": [
+      8,
+      3,
+      3,
+      0,
+      0
+    ],
+    "route_counts_by_target": [
+      8,
+      2,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "removed_family": "IDENTITY_REPRESENTATION",
+    "templates_remaining": 15808,
+    "distinct_targets": 4,
+    "total_family_routes": 22,
+    "total_canonical_hits": 23,
+    "hit_counts_by_target": [
+      10,
+      8,
+      3,
+      2,
+      0
+    ],
+    "route_counts_by_target": [
+      10,
+      7,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "removed_family": "BIOGRAPHICAL_CONSTANT",
+    "templates_remaining": 21568,
+    "distinct_targets": 5,
+    "total_family_routes": 22,
+    "total_canonical_hits": 25,
+    "hit_counts_by_target": [
+      9,
+      11,
+      2,
+      2,
+      1
+    ],
+    "route_counts_by_target": [
+      8,
+      9,
+      2,
+      2,
+      1
+    ]
+  }
+]
